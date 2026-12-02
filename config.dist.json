@@ -1,0 +1,18 @@
+{
+    "windows_local": {
+        "manifest_name": "Windows - Local",
+        "manifest_path": "C:\\Path\\To\\GameBox\\data\\manifests\\local\\manifest.json",
+        "platform_id": "windows",
+        "platform_name": "Windows",
+        "source_id": "local",
+        "source_name": "Local"
+    },
+    "windows_steam": {
+        "manifest_name": "Windows - Steam",
+        "manifest_path": "C:\\Path\\To\\GameBox\\data\\manifests\\steam\\manifest.json",
+        "platform_id": "windows",
+        "platform_name": "Windows",
+        "source_id": "steam",
+        "source_name": "Steam"
+    }
+}

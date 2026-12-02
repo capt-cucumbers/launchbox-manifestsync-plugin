@@ -1,0 +1,52 @@
+# Build outputs
+bin/
+obj/
+build/
+*.zip
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstate
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+
+# Win OS
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+desktop.ini
+
+# Configuration and project-specific overrides
+bridge.json
+config.json
+manifest.json
+!bridge.dist.json
+!config.dist.json
+!manifest.dist.json
+/releases/
+
+# Secrets, logs, temp & agent artifacts
+.env
+.env.*
+!.env*.dist
+.vs/
+logs/
+*.log
+tmp/
+temp/
+*.bak
+.agents/
+PLAN.md
+
+# Local developer tools and private runners
+local/
+scripts/local/
+# Operations Tooling & Manifests
+.*-ops.json
